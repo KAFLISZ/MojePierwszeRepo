@@ -1,1 +1,1 @@
-Tutaj znajduje się funkcja
+Console.WriteLine("Hello, World!");
